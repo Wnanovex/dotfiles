@@ -50,7 +50,7 @@ notify-send "Wallpaper Changed" "$selected"
 # Apply wallpaper in background (parallel execution)
 {
   # Start swww and wal in parallel
-  swww img "$wallpaper_path" --transition-type any --transition-fps 20 --transition-step 90 &
+  awww img "$wallpaper_path" --transition-type any --transition-fps 20 --transition-step 90 &
   wal -i "$wallpaper_path" -e -n -q &
 
   # Wait for both to finish
